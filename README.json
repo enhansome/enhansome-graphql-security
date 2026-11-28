@@ -17,11 +17,11 @@
                 "id": 121147554,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T12:47:36Z",
+                "last_commit": "2026-11-28T02:28:50Z",
                 "open_issues": 109,
                 "owner": "maticzav",
                 "repo": "graphql-shield",
-                "stars": 3574,
+                "stars": 3575,
                 "topics": [
                   "apollo",
                   "graphql",
@@ -111,11 +111,11 @@
                 "id": 518716635,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T18:05:51Z",
+                "last_commit": "2026-11-28T17:54:22Z",
                 "open_issues": 40,
                 "owner": "Escape-Technologies",
                 "repo": "graphql-armor",
-                "stars": 589,
+                "stars": 590,
                 "topics": [
                   "2022",
                   "apollo",
@@ -158,10 +158,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T13:31:56Z",
-                "open_issues": 928,
+                "open_issues": 929,
                 "owner": "hoppscotch",
                 "repo": "hoppscotch",
-                "stars": 80994,
+                "stars": 81004,
                 "topics": [
                   "api",
                   "api-client",
@@ -246,7 +246,7 @@
                 "open_issues": 106,
                 "owner": "APIs-guru",
                 "repo": "graphql-voyager",
-                "stars": 8175,
+                "stars": 8176,
                 "topics": [
                   "api-documentation",
                   "graphql",
@@ -273,7 +273,7 @@
                 "open_issues": 127,
                 "owner": "graphql-hive",
                 "repo": "graphql-inspector",
-                "stars": 1774,
+                "stars": 1776,
                 "topics": [
                   "api",
                   "graphql",
@@ -553,7 +553,7 @@
                 "open_issues": 20,
                 "owner": "swisskyrepo",
                 "repo": "GraphQLmap",
-                "stars": 1703,
+                "stars": 1704,
                 "topics": [
                   "capture-the-flag",
                   "ctf",
@@ -740,7 +740,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:19:23.261Z",
+    "last_updated": "2026-11-28T22:05:03.809Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome GraphQL Security frameworks, libraries, software and resources",
